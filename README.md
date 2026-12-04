@@ -53,6 +53,10 @@ read during fetch. Use --id-mode prefix for prefix queries or --id-regexp for
 regular-expression queries.
 ```
 
+## Installation
+
+The releases page has pre-built binaries for linux. You can download and use `tar -xzf` to extract the required binary.
+
 ## Requirements if building from source
 
 - Rust and Cargo to build the program.
